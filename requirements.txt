@@ -1,0 +1,14 @@
+# Environnement du module « Systèmes de recommandation » (Mastère 2 Data & IA, NEXA)
+# Testé avec Python 3.13 sous Linux, décembre 2026
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-surprise==1.1.5
+implicit==0.7.3
+jupyterlab==4.6.6
+# Embeddings (chap. 5) : installe aussi PyTorch (~1 Go) ; le modèle se télécharge au premier lancement
+sentence-transformers==6.3.0
+
